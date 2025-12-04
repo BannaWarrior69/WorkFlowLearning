@@ -1,0 +1,17 @@
+name: 'Hello World cocker action'
+description: 'Say Hello World docker action'
+inputs:
+  who-to-greet:
+    description: 'Who to greet'
+    required: true
+    default: 'world'
+options:
+  time:
+    description: 'The time we say hello'
+runs:
+  using: 'docker'
+  image: 'Dockerfile'
+  arg:
+    - ${{ input.who-to-greed }}
+  
+    
